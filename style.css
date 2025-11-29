@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+body {
+  margin: 0;
+  font-family:Arial, Helvetica, sans-serif;
+  background: url("gambar.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+}
+
+
+
+
+body:before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  z-index: -1;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.profile-container {
+  display: inline-block;
+  text-align: center;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.08);
+}
+
+.nama {
+  font-size: 1.8em;
+  margin: 10px 0 5px;
+  letter-spacing: 1px;
+}
+
+.jabatan {
+  font-size: 1.1em;
+  color: #ddd;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  margin: 30px auto;
+  padding: 30px;
+  width: 90%;
+  max-width: 800px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+section:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+section:hover h2 {
+  color: #ffd700; 
+  letter-spacing: 1px;
+  transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+section:hover p, section:hover li {
+  color: #f8f8f8;
+  transition: color 0.3s ease;
+}
+
+
+section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+  border-bottom: 2px solid #fff;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+h4 {
+  text-align: center;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 8px 0;
+  background: rgba(255,255,255,0.15);
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+ul li:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #ccc;
+  font-size: 0.9em;
+}
+
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+.profil-foto {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgb(60, 60, 60);
+  margin-bottom: 50px;
+  animation: pulse 3s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+  }
+  70% {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px 20px rgba(255,255,255, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255,255,255, 0);
+  }
+}
+
+
+
+
+.kontak-item:hover i {
+  transform: rotate(10deg);
+}
+
+
+
+
+
+
+.kontak-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.kontak-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px 25px;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  width: 220px;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.kontak-item:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.08);
+}
+
+
+.kontak-item i {
+  font-size: 1.3em;
+  transition: transform 0.3s ease;
+}
+
+
+.fa-envelope { color: #ffb703; }
+.fa-instagram { color: #e4405f; }
+.fa-linkedin { color: #0a66c2; }
+
+.foto-pribadi {
+    width: 160px;   
+    height: 160px;     
+    object-fit: cover;
+    border-radius: 50%; 
+    display: block;
+    margin: 0 auto;  
+    border: 3px solid #fff; 
+    transition: transform 0.4s ease;
+}
+
+
+.foto-pribadi {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+    border: 3px solid #ffffff;
+    
+    /* Animasi */
+    animation: floating 2s ease-in-out infinite;
+}
+
+/* Keyframe animasi */
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
